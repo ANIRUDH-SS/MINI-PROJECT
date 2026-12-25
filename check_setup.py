@@ -35,6 +35,7 @@ packages = [
     ("fastapi", "fastapi"), ("pydantic_settings", "pydantic-settings"), ("sqlalchemy", "sqlalchemy"),
     ("bcrypt", "bcrypt"), ("jwt", "PyJWT"), ("soundfile", "soundfile"), ("librosa", "librosa"),
     ("psutil", "psutil"), ("torch", "torch"), ("torchaudio", "torchaudio"), ("TTS", "coqui-tts"),
+    ("faster_whisper", "faster-whisper"), ("speechbrain", "speechbrain"), ("audioseal", "audioseal"),
 ]
 torch_mod = None
 for module, dist in packages:
